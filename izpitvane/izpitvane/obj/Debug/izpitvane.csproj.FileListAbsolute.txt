@@ -1,0 +1,7 @@
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\obj\Debug\izpitvane.csproj.AssemblyReference.cache
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\obj\Debug\izpitvane.csproj.CoreCompileInputs.cache
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\bin\Debug\izpitvane.exe.config
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\bin\Debug\izpitvane.exe
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\bin\Debug\izpitvane.pdb
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\obj\Debug\izpitvane.exe
+C:\Users\STEM-1-14\Desktop\Yusren 10a\izpitvane\izpitvane\obj\Debug\izpitvane.pdb
